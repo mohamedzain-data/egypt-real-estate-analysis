@@ -30,15 +30,15 @@ No exact duplicate rows or URLs were found. Near-duplicate listings (same price 
 
 **1. Region matters.** For apartments, the median price per sqm in the North Coast (~68,000 EGP) is about 73% higher than in Giza (~39,000 EGP).
 
-![Apartments by region](images/apartments_by_region.png)
+![Apartments by region](apartments_by_region.png)
 
 **2. Property type matters too.** In the North Coast, villas (~112,000 EGP per sqm) cost about 65% more per sqm than apartments (~68,000 EGP).
 
-![North Coast by type](images/north_coast_by_type.png)
+![North Coast by type](north_coast_by_type.png)
 
 **3. Bigger usually means more expensive**, but size alone does not decide the price. Prices spread out a lot for larger units. The chart is zoomed on listings up to 100M EGP and 1,000 sqm.
 
-![Price vs size](images/price_vs_size.png)
+![Price vs size](price_vs_size.png)
 
 ## Limitations
 - Asking prices may be higher than the real sale prices.
